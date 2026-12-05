@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility · Crew of One</title>
+  <meta name="description" content="How Crew of One works with VoiceOver, Voice Control, Switch Control, larger text, Reduce Motion and other iOS accessibility features, by touch or from a game controller.">
+  <link rel="canonical" href="https://crewofone.app/accessibility/">
+  <meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#070b16" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Crew of One">
+  <meta property="og:title" content="Crew of One Accessibility">
+  <meta property="og:url" content="https://crewofone.app/accessibility/">
+  <meta property="og:image" content="https://crewofone.app/assets/og-image.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">
+        <picture>
+          <source srcset="/assets/icon-dark.jpg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/icon-light.jpg" alt="" width="32" height="32">
+        </picture>
+        Crew of One
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!--
+    Describe only what the app does. Keep in step with the app repo:
+    docs/DESIGN.md (Accessibility), docs/HUD_AND_FEEDBACK.md and the Accessibility Nutrition Labels
+    in docs/APP_STORE_SUBMISSION.md.
+  -->
+  <main id="main" class="page container">
+    <article class="prose">
+      <h1>Accessibility</h1>
+      <p class="lead">Crew of One works with the accessibility features built into iOS, and every function can be used by touch or from a game controller.</p>
+
+      <h2 id="voiceover">VoiceOver</h2>
+      <ul>
+        <li>Every button and readout has a name and a value, such as "ISO, 400, Manual", or the free storage with the number of photos that still fit.</li>
+        <li>To change ISO, shutter speed, focus, white balance or exposure compensation, move to it in the strip above the lens buttons and swipe up or down. The dial works the same way.</li>
+        <li>On the camera preview, swipe up or down to change lens. The Actions rotor offers Lock Focus and Exposure and Focus on Center.</li>
+        <li>VoiceOver announces when a photo is taken, when a recording starts and stops, when a setting reaches its limit, and when a controller connects or disconnects.</li>
+        <li>Notices and value readouts stay on screen twice as long while VoiceOver is on.</li>
+        <li>The full status display stays on while VoiceOver is on, so nothing you move to disappears.</li>
+        <li>The grid, level, histogram, zebras and focus peaking are visual aids for the picture, so VoiceOver skips them.</li>
+      </ul>
+
+      <h2 id="voice-control">Voice Control and Switch Control</h2>
+      <p>Every action has a visible, named button, so you can run the camera with Switch Control, or with Voice Control commands such as "Tap Take Photo", "Tap Record Video", "Tap Switch Camera" or "Tap Settings".</p>
+
+      <h2 id="text">Larger text</h2>
+      <p>Text follows your text size setting throughout the app. On the camera screen, text stops growing at a point so it doesn't cover the picture. With one of the larger accessibility text sizes, touch and hold a readout or button there to see it larger.</p>
+
+      <h2 id="vision">Seeing the screen</h2>
+      <ul>
+        <li>The camera screen is dark, and Settings follows Light or Dark Mode.</li>
+        <li>Text over the picture always sits on a frosted or solid background, with a contrast of at least 4.5:1.</li>
+        <li>With Reduce Transparency on, frosted backgrounds become solid.</li>
+        <li>With Increase Contrast on, the highlight that shows the controller's place in menus is stronger.</li>
+        <li>Nothing relies on colour alone. The recording badge says REC, and the level line gets thicker as well as turning yellow when the phone is level.</li>
+      </ul>
+
+      <h2 id="motion">Motion</h2>
+      <p>Animations are short fades. With Reduce Motion on, buttons and panels change without animation.</p>
+
+      <h2 id="sound">Sound and haptics</h2>
+      <ul>
+        <li>Nothing is communicated by sound, vibration or the controller's light alone. Each has an on-screen equivalent, such as the REC badge and timer while recording.</li>
+        <li>Controller haptics, the light bar, adaptive triggers and the recording tones can each be turned off in Settings › Feedback.</li>
+        <li>Crew of One has no videos or audio of its own, so captions and audio descriptions don't apply.</li>
+      </ul>
+
+      <h2 id="input">Touch or controller</h2>
+      <ul>
+        <li>Every function works by touch. A controller is optional.</li>
+        <li>With a controller, you can run the camera and Settings without touching the phone.</li>
+        <li>You can change what each controller button does in the Settings app under General › Game Controller. Crew of One follows your changes.</li>
+      </ul>
+
+      <h2 id="limits">Known limits</h2>
+      <ul>
+        <li>VoiceOver doesn't describe what the camera sees.</li>
+        <li>Pairing a controller and the first permission prompts happen in iOS, not in the app, so a controller can't answer them.</li>
+      </ul>
+
+      <h2 id="feedback">Tell us what doesn't work</h2>
+      <p>If something doesn't work with an accessibility feature you use, email <a href="mailto:aliyev.joseph@yandex.com">aliyev.joseph@yandex.com</a>. Please say which feature, and your iPhone model and iOS version.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="mailto:aliyev.joseph@yandex.com">aliyev.joseph@yandex.com</a></li>
+        </ul>
+      </nav>
+      <p>© 2026 Crew of One</p>
+    </div>
+  </footer>
+</body>
+</html>
