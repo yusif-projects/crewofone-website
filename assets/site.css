@@ -389,6 +389,12 @@ details p:last-child {
   color: var(--text-secondary);
 }
 
+.site-footer a[aria-current="page"] {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
 .site-footer p {
   margin: 0;
 }
