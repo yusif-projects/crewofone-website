@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>アクセシビリティ · Crew of One</title>
+  <meta name="description" content="Crew of OneがVoiceOver、音声コントロール、スイッチコントロール、大きな文字、視差効果を減らすなどのiOSのアクセシビリティ機能とどのように連携するか。タッチでもゲームコントローラでも使えます。">
+  <link rel="canonical" href="https://crewofone.app/ja/accessibility/">
+  <link rel="alternate" hreflang="en" href="https://crewofone.app/accessibility/">
+  <link rel="alternate" hreflang="ru" href="https://crewofone.app/ru/accessibility/">
+  <link rel="alternate" hreflang="az" href="https://crewofone.app/az/accessibility/">
+  <link rel="alternate" hreflang="tr" href="https://crewofone.app/tr/accessibility/">
+  <link rel="alternate" hreflang="de" href="https://crewofone.app/de/accessibility/">
+  <link rel="alternate" hreflang="fr" href="https://crewofone.app/fr/accessibility/">
+  <link rel="alternate" hreflang="es" href="https://crewofone.app/es/accessibility/">
+  <link rel="alternate" hreflang="it" href="https://crewofone.app/it/accessibility/">
+  <link rel="alternate" hreflang="pt-BR" href="https://crewofone.app/pt-br/accessibility/">
+  <link rel="alternate" hreflang="ja" href="https://crewofone.app/ja/accessibility/">
+  <link rel="alternate" hreflang="ko" href="https://crewofone.app/ko/accessibility/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://crewofone.app/zh-hans/accessibility/">
+  <link rel="alternate" hreflang="x-default" href="https://crewofone.app/accessibility/">
+  <meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#070b16" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Crew of One">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Crew of Oneのアクセシビリティ">
+  <meta property="og:url" content="https://crewofone.app/ja/accessibility/">
+  <meta property="og:image" content="https://crewofone.app/assets/og-image.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">コンテンツへスキップ</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/ja/">
+        <picture>
+          <source srcset="/assets/icon-dark.jpg" media="(prefers-color-scheme: dark)">
+          <img src="/assets/icon-light.jpg" alt="" width="32" height="32">
+        </picture>
+        Crew of One
+      </a>
+      <nav class="site-nav" aria-label="メイン">
+        <ul>
+          <li><a href="/ja/support/">サポート</a></li>
+          <li><a href="/ja/privacy/">プライバシー</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page container">
+    <article class="prose">
+      <h1>アクセシビリティ</h1>
+      <p class="lead">Crew of OneはiOSに組み込まれたアクセシビリティ機能に対応しており、すべての機能をタッチまたはゲームコントローラで使えます。</p>
+
+      <h2 id="voiceover">VoiceOver</h2>
+      <ul>
+        <li>すべてのボタンと表示には名前と値があります。たとえば「ISO、400、手動」や、空き容量とあと何枚の写真を保存できるかです。</li>
+        <li>ISO、シャッタースピード、フォーカス、ホワイトバランス、露出補正を変更するには、レンズボタンの上のストリップでその項目に移動し、上下にスワイプします。ダイヤルも同じように操作できます。</li>
+        <li>カメラのプレビューで上下にスワイプすると、レンズを切り替えられます。アクションローターでは「ピントと露出をロック」と「中央にピントを合わせる」を使えます。</li>
+        <li>VoiceOverは、写真が撮影されたとき、録画が開始・停止したとき、設定が限界に達したとき、コントローラが接続・切断されたときに読み上げます。</li>
+        <li>VoiceOverがオンのときは、通知と値の表示が2倍長く画面に残ります。</li>
+        <li>VoiceOverがオンのときは、移動先が消えないように、フルのステータス表示がオンのままになります。</li>
+        <li>グリッド、水平、ヒストグラム、ゼブラ、フォーカスピーキングは画像を見るための視覚的な補助なので、VoiceOverでは読み飛ばされます。</li>
+      </ul>
+
+      <h2 id="voice-control">音声コントロールとスイッチコントロール</h2>
+      <p>すべての操作には名前の付いたボタンが表示されているので、スイッチコントロールでカメラを操作したり、ボタンを名前でタップする音声コントロールのコマンドで「写真を撮る」「ビデオを記録」「カメラを切り替える」「設定」などを操作したりできます。</p>
+
+      <h2 id="text">大きな文字</h2>
+      <p>アプリ全体で、文字は文字サイズの設定に従います。カメラ画面では、画像を覆わないように文字の拡大がある程度で止まります。アクセシビリティの大きな文字サイズを使っているときは、そこにある表示やボタンを長押しすると拡大して表示できます。</p>
+
+      <h2 id="vision">画面を見る</h2>
+      <ul>
+        <li>カメラ画面は暗い表示で、設定はライトモードまたはダークモードに従います。</li>
+        <li>画像の上の文字は、常にすりガラス状または不透明な背景の上にあり、コントラストは4.5:1以上です。</li>
+        <li>「透明度を下げる」がオンのときは、すりガラス状の背景が不透明になります。</li>
+        <li>「コントラストを上げる」がオンのときは、メニューでコントローラの位置を示すハイライトが強くなります。</li>
+        <li>色だけに頼る表示はありません。録画バッジにはRECと表示され、電話が水平になると水平線は黄色になるだけでなく太くなります。</li>
+      </ul>
+
+      <h2 id="motion">動き</h2>
+      <p>アニメーションは短いフェードです。「視差効果を減らす」がオンのときは、ボタンやパネルがアニメーションなしで切り替わります。</p>
+
+      <h2 id="sound">サウンドと振動</h2>
+      <ul>
+        <li>サウンド、振動、コントローラの光だけで伝える情報はありません。録画中のRECバッジとタイマーのように、すべてに画面上の対応する表示があります。</li>
+        <li>コントローラの振動、ライトバー、アダプティブトリガー、録画サウンドは、それぞれ“設定”›“フィードバック”でオフにできます。</li>
+        <li>Crew of Oneには独自のビデオやオーディオがないため、字幕と音声解説は該当しません。</li>
+      </ul>
+
+      <h2 id="input">タッチまたはコントローラ</h2>
+      <ul>
+        <li>すべての機能はタッチで使えます。コントローラはなくても使えます。</li>
+        <li>コントローラを使えば、電話に触れずにカメラと設定を操作できます。</li>
+        <li>各コントローラボタンの機能は、“設定”アプリの“一般”›“ゲームコントローラ”で変更できます。Crew of Oneは変更内容に従います。</li>
+      </ul>
+
+      <h2 id="limits">既知の制限</h2>
+      <ul>
+        <li>VoiceOverは、カメラに写っているものを説明しません。</li>
+        <li>コントローラのペアリングと最初のアクセス許可の確認はアプリではなくiOSで行われるため、コントローラでは応答できません。</li>
+      </ul>
+
+      <h2 id="feedback">うまく動かない点をお知らせください</h2>
+      <p>お使いのアクセシビリティ機能で動作しないことがあれば、<a href="mailto:aliyev.joseph@yandex.com">aliyev.joseph@yandex.com</a>までメールでお知らせください。どの機能か、iPhoneのモデル、iOSのバージョンを添えてください。</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="フッター">
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/support/">サポート</a></li>
+          <li><a href="/ja/privacy/">プライバシーポリシー</a></li>
+          <li><a href="mailto:aliyev.joseph@yandex.com">aliyev.joseph@yandex.com</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="言語">
+        <ul>
+          <li><a href="/accessibility/" lang="en" hreflang="en">English</a></li>
+          <li><a href="/ru/accessibility/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="/az/accessibility/" lang="az" hreflang="az">Azərbaycan dili</a></li>
+          <li><a href="/tr/accessibility/" lang="tr" hreflang="tr">Türkçe</a></li>
+          <li><a href="/de/accessibility/" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="/fr/accessibility/" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="/es/accessibility/" lang="es" hreflang="es">Español</a></li>
+          <li><a href="/it/accessibility/" lang="it" hreflang="it">Italiano</a></li>
+          <li><a href="/pt-br/accessibility/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="/ja/accessibility/" lang="ja" hreflang="ja" aria-current="page">日本語</a></li>
+          <li><a href="/ko/accessibility/" lang="ko" hreflang="ko">한국어</a></li>
+          <li><a href="/zh-hans/accessibility/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+        </ul>
+      </nav>
+      <p>© 2026 Crew of One</p>
+    </div>
+  </footer>
+</body>
+</html>
