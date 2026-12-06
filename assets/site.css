@@ -145,14 +145,17 @@ img {
   text-decoration: none;
 }
 
+/* Block, so the icon doesn't sit on a text baseline with space under it, and lines up with the brand name. */
 .brand img {
+  display: block;
   width: 2rem;
   height: 2rem;
   border-radius: 22.5%;
 }
 
-.site-nav ul {
+.site-nav > ul {
   display: flex;
+  align-items: center;
   gap: 1.25rem;
   margin: 0;
   padding: 0;
@@ -168,6 +171,124 @@ img {
 .site-nav a:hover,
 .site-nav a[aria-current="page"] {
   color: var(--text);
+}
+
+/* Language menu. A <details> opens and closes it, because the site runs no JavaScript. */
+
+.lang-menu {
+  position: relative;
+}
+
+/* Inline layout rather than flex, which Safari has not always supported on <summary>. */
+.lang-menu summary {
+  display: block;
+  padding-block: 0.25rem;
+  line-height: 1.5rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+}
+
+.lang-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang-menu summary:hover,
+.lang-menu[open] summary {
+  color: var(--text);
+}
+
+.lang-menu svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lang-icon {
+  width: 1.125em;
+  height: 1.125em;
+  vertical-align: -0.25em;
+}
+
+.lang-chevron {
+  width: 0.75em;
+  height: 0.75em;
+  vertical-align: -0.05em;
+  stroke-width: 2.5;
+}
+
+.lang-menu[open] .lang-chevron {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lang-chevron {
+    transition: transform 0.15s ease;
+  }
+}
+
+.lang-menu ul {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  inset-inline-end: 0;
+  z-index: 20;
+  min-width: 12rem;
+  margin: 0;
+  padding: 0.375rem;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 0.875rem;
+  box-shadow: 0 1rem 2rem -1rem rgba(7, 11, 22, 0.35);
+}
+
+.lang-menu li a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  white-space: nowrap;
+}
+
+.lang-menu li a:hover {
+  background: var(--bg);
+}
+
+.lang-menu a[aria-current="page"] {
+  font-weight: 650;
+}
+
+/* Below this width the header doesn't fit on one line in every language. The menu stays top right, beside the brand, and the other links move to a second line. */
+@media (max-width: 40rem) {
+  .site-header .container {
+    position: relative;
+  }
+
+  .site-nav {
+    flex-basis: 100%;
+  }
+
+  .lang-menu {
+    position: absolute;
+    top: 0;
+    inset-inline-end: 0;
+  }
+}
+
+/* On the narrowest screens only the globe shows. Screen readers still read the language name. */
+@media (max-width: 30rem) {
+  .lang-current {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 /* Type */
@@ -340,25 +461,25 @@ tbody th {
   font-weight: 500;
 }
 
-details {
+main details {
   border-bottom: 1px solid var(--surface-border);
   padding-block: 0.875rem;
 }
 
-details:first-of-type {
+main details:first-of-type {
   border-top: 1px solid var(--surface-border);
 }
 
-summary {
+main summary {
   cursor: pointer;
   font-weight: 600;
 }
 
-details[open] summary {
+main details[open] summary {
   margin-bottom: 0.5rem;
 }
 
-details p:last-child {
+main details p:last-child {
   margin-bottom: 0;
 }
 
