@@ -7,6 +7,8 @@
   --text: #0b1224;
   --text-secondary: #4a5670;
   --accent: #2456d6;
+  --accent-hover: #1c47b8;
+  --on-accent: #ffffff;
   --glow-a: rgba(61, 123, 255, 0.18);
   --glow-b: rgba(142, 92, 255, 0.12);
   --focus: #2456d6;
@@ -29,6 +31,8 @@
     --text: #eef2f9;
     --text-secondary: #a6b2c8;
     --accent: #7fa8ff;
+    --accent-hover: #a3c0ff;
+    --on-accent: #070b16;
     --glow-a: rgba(61, 123, 255, 0.28);
     --glow-b: rgba(142, 92, 255, 0.2);
     --focus: #9dbdff;
@@ -74,7 +78,8 @@ a {
 }
 
 a:focus-visible,
-summary:focus-visible {
+summary:focus-visible,
+button:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 3px;
   border-radius: 0.25rem;
@@ -352,14 +357,97 @@ ol {
   margin-inline: auto;
 }
 
-.availability {
+.button {
   display: inline-block;
-  margin-top: 1rem;
   padding: 0.625rem 1.25rem;
-  border: 1px solid var(--surface-border);
+  border: 1px solid transparent;
   border-radius: 999px;
-  background: var(--surface);
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
   font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--accent-hover);
+}
+
+/* Keeps the focus ring round, over the smaller radius the shared focus rule gives links. */
+.button:focus-visible {
+  border-radius: 999px;
+}
+
+.button-secondary {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--surface-border);
+}
+
+.button-secondary:hover {
+  background: var(--bg);
+}
+
+.beta-open {
+  margin-top: 1rem;
+}
+
+.beta-caption {
+  margin: 0.75rem 0 0;
+  font-size: 0.9375rem;
+}
+
+/* The beta pop-up opens through the popover attribute, so it needs no JavaScript. */
+.beta-popover {
+  width: min(100% - 2rem, 34rem);
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  padding: 1.75rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius);
+  box-shadow: 0 1.5rem 3rem -1rem rgba(7, 11, 22, 0.45);
+  text-align: start;
+}
+
+/* A literal colour, because older Safari doesn't pass custom properties to ::backdrop. */
+.beta-popover::backdrop {
+  background: rgba(7, 11, 22, 0.55);
+}
+
+.beta-popover h2 {
+  margin-top: 0;
+}
+
+.beta-popover .muted {
+  font-size: 0.9375rem;
+}
+
+.beta-popover p:last-child {
+  margin-bottom: 0;
+}
+
+.beta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+/* Browsers without popover support show the steps inline and hide the buttons that would do nothing there. */
+@supports not selector(:popover-open) {
+  .beta-open,
+  .beta-close {
+    display: none;
+  }
+
+  .beta-popover {
+    max-height: none;
+    margin: 1.5rem auto 0;
+  }
 }
 
 .features {

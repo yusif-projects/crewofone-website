@@ -88,7 +88,24 @@
       <h1 id="hero-title">Crew of One</h1>
       <p class="lead">A manual camera you can run from across the room. Pair a game controller, put your iPhone on a tripod, and take photos and videos without touching the phone.</p>
       <p class="muted">Every control is also on screen, so a controller is optional.</p>
-      <p class="availability">Coming soon to the App Store for iPhone</p>
+      <button class="button beta-open" type="button" popovertarget="beta">Join the beta</button>
+      <div id="beta" class="beta-popover" popover role="dialog" aria-labelledby="beta-title">
+        <h2 id="beta-title">Join the Crew of One beta</h2>
+        <p>The beta runs on TestFlight, Apple's free app for trying apps before they reach the App Store.</p>
+        <ol class="steps">
+          <li>On your iPhone, install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight from the App Store</a>.</li>
+          <li>On the same iPhone, open the beta link below and tap View in TestFlight.</li>
+          <li>In TestFlight, tap Accept, then Install. Crew of One appears on your Home Screen like any other app.</li>
+        </ol>
+        <div class="beta-actions">
+          <a class="button" href="https://testflight.apple.com/join/evtXY354">Open the beta link</a>
+          <button class="button button-secondary beta-close" type="button" popovertarget="beta" popovertargetaction="hide">Close</button>
+        </div>
+        <p class="muted">Each beta build works for 90 days, and TestFlight tells you when a new one is ready. You can send feedback from TestFlight, or email <a href="mailto:aliyev.joseph@yandex.com">aliyev.joseph@yandex.com</a>.</p>
+        <p class="muted">TestFlight is run by Apple. If you join through this link, we don't see your name or email address. We see only your number of sessions and crashes, the day you installed the app and the version you have.</p>
+        <p class="muted">On a Mac or PC? Open crewofone.app on your iPhone and join from there.</p>
+      </div>
+      <p class="muted beta-caption">Coming soon to the App Store for iPhone</p>
     </section>
 
     <section class="container" aria-labelledby="features-title">
@@ -170,7 +187,7 @@
           <li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
         </ul>
       </nav>
-      <p>Xbox is a trademark of Microsoft Corporation. PlayStation, DualSense and DualShock are trademarks of Sony Interactive Entertainment Inc. iPhone is a trademark of Apple Inc. App Store is a service mark of Apple Inc.</p>
+      <p>Xbox is a trademark of Microsoft Corporation. PlayStation, DualSense and DualShock are trademarks of Sony Interactive Entertainment Inc. iPhone and TestFlight are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
       <p>© 2026 Crew of One</p>
     </div>
   </footer>

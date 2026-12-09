@@ -88,7 +88,24 @@
       <h1 id="hero-title">Crew of One</h1>
       <p class="lead">Una fotocamera manuale che puoi comandare dall’altra parte della stanza. Abbina un controller, metti l’iPhone su un treppiede e scatta foto e video senza toccare il telefono.</p>
       <p class="muted">Ogni controllo è anche sullo schermo, quindi il controller è facoltativo.</p>
-      <p class="availability">Presto su App Store per iPhone</p>
+      <button class="button beta-open" type="button" popovertarget="beta">Partecipa alla beta</button>
+      <div id="beta" class="beta-popover" popover role="dialog" aria-labelledby="beta-title">
+        <h2 id="beta-title">Partecipa alla beta di Crew of One</h2>
+        <p>La beta è distribuita tramite TestFlight, l’app gratuita di Apple per provare le app prima che arrivino su App Store.</p>
+        <ol class="steps">
+          <li>Sul tuo iPhone, installa <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight da App Store</a>.</li>
+          <li>Sullo stesso iPhone, apri il link della beta qui sotto e tocca il pulsante per aprirlo in TestFlight.</li>
+          <li>In TestFlight, accetta l’invito e installa Crew of One. L’app comparirà nella schermata Home come qualsiasi altra.</li>
+        </ol>
+        <div class="beta-actions">
+          <a class="button" href="https://testflight.apple.com/join/evtXY354">Apri il link della beta</a>
+          <button class="button button-secondary beta-close" type="button" popovertarget="beta" popovertargetaction="hide">Chiudi</button>
+        </div>
+        <p class="muted">Ogni versione beta funziona per 90 giorni e TestFlight ti avvisa quando ne è disponibile una nuova. Puoi inviare un feedback da TestFlight o scrivere a <a href="mailto:aliyev.joseph@yandex.com">aliyev.joseph@yandex.com</a>.</p>
+        <p class="muted">TestFlight è gestito da Apple. Se partecipi tramite questo link, non vediamo il tuo nome né il tuo indirizzo email. Vediamo solo il numero di sessioni e di arresti anomali, il giorno dell’installazione e la versione installata.</p>
+        <p class="muted">Sei su un Mac o un PC? Apri crewofone.app sul tuo iPhone e partecipa da lì.</p>
+      </div>
+      <p class="muted beta-caption">Presto su App Store per iPhone</p>
     </section>
 
     <section class="container" aria-labelledby="features-title">
@@ -170,7 +187,7 @@
           <li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
         </ul>
       </nav>
-      <p>Xbox è un marchio di Microsoft Corporation. PlayStation, DualSense e DualShock sono marchi di Sony Interactive Entertainment Inc. iPhone è un marchio di Apple Inc. App Store è un marchio di servizio di Apple Inc.</p>
+      <p>Xbox è un marchio di Microsoft Corporation. PlayStation, DualSense e DualShock sono marchi di Sony Interactive Entertainment Inc. iPhone e TestFlight sono marchi di Apple Inc. App Store è un marchio di servizio di Apple Inc.</p>
       <p>© 2026 Crew of One</p>
     </div>
   </footer>
