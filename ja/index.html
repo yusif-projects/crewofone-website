@@ -19,8 +19,8 @@
   <link rel="alternate" hreflang="ko" href="https://crewofone.app/ko/">
   <link rel="alternate" hreflang="zh-Hans" href="https://crewofone.app/zh-hans/">
   <link rel="alternate" hreflang="x-default" href="https://crewofone.app/">
-  <meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#070b16" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Crew of One">
   <meta property="og:locale" content="ja_JP">
@@ -80,119 +80,359 @@
   </header>
 
   <main id="main">
-    <section class="hero container" aria-labelledby="hero-title">
-      <picture>
-        <source srcset="/assets/icon-dark.jpg" media="(prefers-color-scheme: dark)">
-        <img class="app-icon" src="/assets/icon-light.jpg" alt="Crew of Oneのアプリアイコン: カメラの絞りの中にあるゲームコントローラ" width="160" height="160">
-      </picture>
-      <h1 id="hero-title">Crew of One</h1>
-      <p class="lead">部屋の向こうからでも操作できるマニュアルカメラです。ゲームコントローラをペアリングし、iPhoneを三脚に載せれば、本体に触れずに写真やビデオを撮影できます。</p>
-      <p class="muted">すべての操作は画面にもあるので、コントローラはなくても使えます。</p>
-      <button class="button beta-open" type="button" popovertarget="beta">ベータ版に参加</button>
-      <div id="beta" class="beta-popover" popover role="dialog" aria-labelledby="beta-title">
-        <h2 id="beta-title">Crew of Oneのベータ版に参加</h2>
-        <p>ベータ版はTestFlightで配信しています。TestFlightは、App Storeで公開される前のアプリを試せるAppleの無料アプリです。</p>
-        <ol class="steps">
-          <li>iPhoneに<a href="https://apps.apple.com/app/testflight/id899247664">App StoreからTestFlight</a>をインストールします。</li>
-          <li>同じiPhoneで下のベータ版リンクを開き、ボタンをタップしてTestFlightで開きます。</li>
-          <li>TestFlightで招待を受け入れ、Crew of Oneをインストールします。ほかのアプリと同じようにホーム画面に表示されます。</li>
-        </ol>
-        <div class="beta-actions">
-          <a class="button" href="https://testflight.apple.com/join/evtXY354">ベータ版リンクを開く</a>
-          <button class="button button-secondary beta-close" type="button" popovertarget="beta" popovertargetaction="hide">閉じる</button>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Crew of One</h1>
+          <p class="lead">部屋の<wbr>向こうからでも<wbr>操作できる<wbr>マニュアルカメラです。<wbr>ゲームコントローラを<wbr>ペアリングし、<wbr>iPhoneを<wbr>三脚に<wbr>載せれば、<wbr>本体に<wbr>触れずに<wbr>写真や<wbr>ビデオを<wbr>撮影できます。</p>
+          <p class="muted">すべての操作は画面にもあるので、コントローラはなくても使えます。</p>
+          <button class="button button-large beta-open" type="button" popovertarget="beta">ベータ版に参加</button>
+          <div id="beta" class="beta-popover" popover role="dialog" aria-labelledby="beta-title">
+            <h2 id="beta-title">Crew of Oneのベータ版に参加</h2>
+            <p>ベータ版はTestFlightで配信しています。TestFlightは、App Storeで公開される前のアプリを試せるAppleの無料アプリです。</p>
+            <ol class="steps">
+              <li>iPhoneに<a href="https://apps.apple.com/app/testflight/id899247664">App StoreからTestFlight</a>をインストールします。</li>
+              <li>同じiPhoneで下のベータ版リンクを開き、ボタンをタップしてTestFlightで開きます。</li>
+              <li>TestFlightで招待を受け入れ、Crew of Oneをインストールします。ほかのアプリと同じようにホーム画面に表示されます。</li>
+            </ol>
+            <div class="beta-actions">
+              <a class="button" href="https://testflight.apple.com/join/evtXY354">ベータ版リンクを開く</a>
+              <button class="button button-secondary beta-close" type="button" popovertarget="beta" popovertargetaction="hide">閉じる</button>
+            </div>
+            <p class="muted">各ベータ版ビルドは90日間使用でき、新しいビルドが公開されるとTestFlightから通知が届きます。フィードバックはTestFlightから送信するか、<a href="mailto:aliyev.joseph@yandex.com">aliyev.joseph@yandex.com</a>までメールでお送りください。</p>
+            <p class="muted">TestFlightはAppleが運営しています。このリンクから参加した場合、私たちに名前やメールアドレスが知らされることはありません。わかるのは、セッション数とクラッシュ数、インストール日、インストールされているバージョンだけです。</p>
+            <p class="muted">MacやPCでご覧の場合は、iPhoneでcrewofone.appを開いて参加してください。</p>
+          </div>
+          <p class="muted beta-caption">iPhone向けにApp Storeで近日公開</p>
         </div>
-        <p class="muted">各ベータ版ビルドは90日間使用でき、新しいビルドが公開されるとTestFlightから通知が届きます。フィードバックはTestFlightから送信するか、<a href="mailto:aliyev.joseph@yandex.com">aliyev.joseph@yandex.com</a>までメールでお送りください。</p>
-        <p class="muted">TestFlightはAppleが運営しています。このリンクから参加した場合、私たちに名前やメールアドレスが知らされることはありません。わかるのは、セッション数とクラッシュ数、インストール日、インストールされているバージョンだけです。</p>
-        <p class="muted">MacやPCでご覧の場合は、iPhoneでcrewofone.appを開いて参加してください。</p>
+        <svg class="hero-art" viewBox="0 0 560 720" width="560" height="720" role="img" aria-labelledby="hero-art-title">
+          <title id="hero-art-title">画面にCrew of Oneのアプリアイコンを表示した三脚上のiPhoneと、その手前のゲームコントローラ</title>
+          <defs>
+            <linearGradient id="pad-body-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e2e2e7"/></linearGradient>
+            <linearGradient id="pad-body-dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a4e"/><stop offset="1" stop-color="#2a2a2c"/></linearGradient>
+            <radialGradient id="pad-volume" cx="0.5" cy="0.28" r="0.78"><stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="0.62" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.16"/></radialGradient>
+            <radialGradient id="pad-grip" cx="0.5" cy="0.62" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.12"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
+            <radialGradient id="pad-cap" cx="0.5" cy="0.5" r="0.5"><stop class="pad-cap-centre" offset="0.2"/><stop class="pad-cap-rim" offset="1"/></radialGradient>
+            <linearGradient id="hero-frame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b6b70"/><stop offset="0.05" stop-color="#2c2c2e"/><stop offset="0.95" stop-color="#2c2c2e"/><stop offset="1" stop-color="#6b6b70"/></linearGradient>
+            <linearGradient id="hero-screen" x1="0.1" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#5f5bff"/><stop offset="0.55" stop-color="#7a45e8"/><stop offset="1" stop-color="#b54bbe"/></linearGradient>
+            <radialGradient id="hero-sheen" cx="0.2" cy="0.1" r="0.9"><stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+            <filter id="hero-blur-lg" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="30"/></filter>
+            <filter id="hero-blur-sm" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+            <clipPath id="hero-icon-clip"><rect x="221" y="226" width="118" height="118" rx="27"/></clipPath>
+          </defs>
+          <rect class="art-glow" x="180" y="140" width="200" height="440" rx="70" filter="url(#hero-blur-lg)"/>
+          <path class="art-metal-back" d="M276 648 112 780" stroke-width="15" stroke-linecap="round"/>
+          <path class="art-metal-back" d="M284 648 448 780" stroke-width="15" stroke-linecap="round"/>
+          <rect class="art-metal-light" x="174" y="712" width="26" height="11" rx="3" transform="rotate(-39 187 717)"/>
+          <rect class="art-metal-light" x="360" y="712" width="26" height="11" rx="3" transform="rotate(39 373 717)"/>
+          <path class="art-metal" d="M280 650v130" stroke-width="17" stroke-linecap="round"/>
+          <rect class="art-metal-light" x="267" y="704" width="26" height="11" rx="3"/>
+          <rect class="art-metal" x="270" y="540" width="20" height="72" rx="4"/>
+          <circle class="art-metal" cx="280" cy="616" r="21"/>
+          <rect class="art-metal" x="232" y="630" width="96" height="22" rx="8"/>
+          <rect class="art-metal" x="126" y="266" width="308" height="56" rx="12"/>
+          <rect class="art-metal-light" x="432" y="282" width="16" height="24" rx="5"/>
+          <rect class="art-metal" x="146" y="132" width="6" height="30" rx="2"/>
+          <rect class="art-metal" x="146" y="182" width="6" height="54" rx="2"/>
+          <rect class="art-metal" x="146" y="246" width="6" height="54" rx="2"/>
+          <rect class="art-metal" x="408" y="196" width="6" height="84" rx="2"/>
+          <rect x="150" y="20" width="260" height="540" rx="50" fill="url(#hero-frame)"/>
+          <rect x="157" y="27" width="246" height="526" rx="43" fill="#050506"/>
+          <rect x="164" y="34" width="232" height="512" rx="37" fill="url(#hero-screen)"/>
+          <rect x="164" y="34" width="232" height="512" rx="37" fill="url(#hero-sheen)"/>
+          <rect x="246" y="50" width="68" height="22" rx="11" fill="#050506"/>
+          <rect x="221" y="240" width="118" height="118" rx="27" fill="#1d1050" opacity="0.45" filter="url(#hero-blur-sm)"/>
+          <image href="/assets/icon-light.jpg" x="221" y="226" width="118" height="118" clip-path="url(#hero-icon-clip)" preserveAspectRatio="xMidYMid slice"/>
+          <g transform="translate(-24 522) scale(0.74) rotate(-6 160 110)">
+            <ellipse class="art-shadow" cx="164" cy="228" rx="150" ry="14" filter="url(#hero-blur-sm)"/>
+            <path class="art-pad-trigger" d="M86 30l2-16c1-6 8-9 16-9h10c6 0 10 4 10 10l-2 15z"/>
+            <path class="art-pad-trigger" d="M234 30l-2-16c-1-6-8-9-16-9h-10c-6 0-10 4-10 10l2 15z"/>
+            <path class="art-pad-bumper" d="M58 44c4-14 18-22 38-24l28-2c4 0 6 3 6 7l-1 7c-19 0-43 2-59 12z"/>
+            <path class="art-pad-bumper" d="M262 44c-4-14-18-22-38-24l-28-2c-4 0-6 3-6 7l1 7c19 0 43 2 59 12z"/>
+            <path class="art-pad-body" d="M160 30c36 0 62-8 92 0 40 12 60 66 66 120 4 40-6 64-30 66-20 2-36-14-50-34-12-16-24-24-42-24h-72c-18 0-30 8-42 24-14 20-30 36-50 34-24-2-34-26-30-66 6-54 26-108 66-120 30-8 56 0 92 0z"/>
+            <path fill="url(#pad-volume)" d="M160 30c36 0 62-8 92 0 40 12 60 66 66 120 4 40-6 64-30 66-20 2-36-14-50-34-12-16-24-24-42-24h-72c-18 0-30 8-42 24-14 20-30 36-50 34-24-2-34-26-30-66 6-54 26-108 66-120 30-8 56 0 92 0z"/>
+            <ellipse fill="url(#pad-grip)" cx="34" cy="176" rx="40" ry="46"/>
+            <ellipse fill="url(#pad-grip)" cx="286" cy="176" rx="40" ry="46"/>
+            <path class="art-pad-highlight" d="M72 34c28-7 52 0 88 0s60-7 88 0"/>
+            <g class="art-pad-key-hl" transform="translate(0 -1.2)">
+              <rect x="64" y="85.5" width="36" height="13" rx="3.5"/>
+              <rect x="75.5" y="74" width="13" height="36" rx="3.5"/>
+              <circle cx="238" cy="74" r="8.5"/>
+              <circle cx="238" cy="110" r="8.5"/>
+              <circle cx="220" cy="92" r="8.5"/>
+              <circle cx="256" cy="92" r="8.5"/>
+              <rect x="134" y="68" width="16" height="6" rx="3"/>
+              <rect x="170" y="68" width="16" height="6" rx="3"/>
+              <circle cx="160" cy="100" r="7"/>
+            </g>
+            <g class="art-pad-key">
+              <rect x="64" y="85.5" width="36" height="13" rx="3.5"/>
+              <rect x="75.5" y="74" width="13" height="36" rx="3.5"/>
+              <circle cx="238" cy="74" r="8.5"/>
+              <circle cx="238" cy="110" r="8.5"/>
+              <circle cx="220" cy="92" r="8.5"/>
+              <circle cx="256" cy="92" r="8.5"/>
+              <rect x="134" y="68" width="16" height="6" rx="3"/>
+              <rect x="170" y="68" width="16" height="6" rx="3"/>
+              <circle cx="160" cy="100" r="7"/>
+            </g>
+            <circle class="art-pad-stick" cx="124" cy="128" r="20"/>
+            <circle fill="url(#pad-cap)" cx="124" cy="128" r="13.5"/>
+            <circle class="art-pad-stick" cx="196" cy="128" r="20"/>
+            <circle fill="url(#pad-cap)" cx="196" cy="128" r="13.5"/>
+          </g>
+        </svg>
       </div>
-      <p class="muted beta-caption">iPhone向けにApp Storeで近日公開</p>
     </section>
 
-    <section class="how container" aria-labelledby="how-title">
-      <h2 id="how-title">使い方</h2>
-      <ol class="how-steps">
-        <li class="card">
-          <h3>コントローラをペアリング</h3>
-          <p class="muted">Xbox Wireless Controller、DualSense、DualShock 4、またはスティックが2本あるその他のMFiコントローラを、iPhoneのBluetooth設定でペアリングします。<a href="/ja/support/#pair">ペアリングの方法を見る</a></p>
-        </li>
-        <li class="card">
-          <h3>撮影の準備</h3>
-          <p class="muted">iPhoneを三脚に載せます。コントローラが接続されると、画面には必要なものだけが残り、ステータス表示は数メートル先からでも読めます。</p>
-        </li>
-        <li class="card">
-          <h3>部屋の向こうから撮影</h3>
-          <p class="muted">右トリガーで写真を撮るか録画を開始すると、振動機能のあるコントローラが軽い振動で知らせます。</p>
-        </li>
-      </ol>
+    <section class="band band-alt" aria-labelledby="how-title">
+      <div class="container">
+        <h2 id="how-title" class="section-title band-head">使い方</h2>
+        <ol class="how-steps">
+          <li>
+            <svg class="icon" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+              <path class="soft" d="M20 30c4-2 8-1 12-1s8-1 12 1c5 2 8 10 8 16 0 5-4 6-7 3-3-3-5-6-9-6h-8c-4 0-6 3-9 6-3 3-7 2-7-3 0-6 3-14 8-16z"/>
+              <path d="M20 30c4-2 8-1 12-1s8-1 12 1c5 2 8 10 8 16 0 5-4 6-7 3-3-3-5-6-9-6h-8c-4 0-6 3-9 6-3 3-7 2-7-3 0-6 3-14 8-16z"/>
+              <path d="M19 37h7M22.5 33.5v7"/>
+              <circle class="fill" cx="41" cy="35" r="1.8"/>
+              <circle class="fill" cx="45" cy="39" r="1.8"/>
+              <path d="M26.5 19.5a8 8 0 0 1 11 0M22 14.5a14.5 14.5 0 0 1 20 0"/>
+            </svg>
+            <h3>コントローラをペアリング</h3>
+            <p class="muted">Xbox Wireless Controller、DualSense、DualShock 4、またはスティックが2本あるその他のMFiコントローラを、iPhoneのBluetooth設定でペアリングします。<a href="/ja/support/#pair">ペアリングの方法を見る</a></p>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+              <rect class="soft" x="23" y="5" width="18" height="30" rx="4"/>
+              <rect x="23" y="5" width="18" height="30" rx="4"/>
+              <path d="M29 9h6"/>
+              <path d="M32 35v7M27 42h10M32 42 20 60M32 42l12 18M32 42v18"/>
+            </svg>
+            <h3>撮影の準備</h3>
+            <p class="muted">iPhoneを三脚に載せます。コントローラが接続されると、画面には必要なものだけが残り、ステータス表示は数メートル先からでも読めます。</p>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+              <circle class="soft" cx="32" cy="32" r="15"/>
+              <circle cx="32" cy="32" r="15"/>
+              <circle class="fill" cx="32" cy="32" r="9"/>
+              <path d="M32 5v6M32 53v6M5 32h6M53 32h6M12.9 12.9l4.2 4.2M46.9 46.9l4.2 4.2M12.9 51.1l4.2-4.2M46.9 17.1l4.2-4.2"/>
+            </svg>
+            <h3>部屋の向こうから撮影</h3>
+            <p class="muted">右トリガーで写真を撮るか録画を開始すると、振動機能のあるコントローラが軽い振動で知らせます。</p>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <section class="container" aria-labelledby="features-title">
-      <h2 id="features-title" class="visually-hidden">機能</h2>
-      <ul class="features">
-        <li class="card">
-          <h3>コントローラで操作</h3>
-          <ul>
+    <section class="band" aria-labelledby="gamepad-title">
+      <div class="container gamepad-grid">
+        <svg class="gamepad-art" viewBox="0 0 600 470" width="600" height="470" aria-hidden="true">
+          <g transform="translate(60 74) scale(1.5)">
+            <ellipse class="art-shadow" cx="160" cy="228" rx="140" ry="12" filter="url(#hero-blur-sm)"/>
+            <path class="art-pad-trigger" d="M86 30l2-16c1-6 8-9 16-9h10c6 0 10 4 10 10l-2 15z"/>
+            <path class="art-pad-trigger" d="M234 30l-2-16c-1-6-8-9-16-9h-10c-6 0-10 4-10 10l2 15z"/>
+            <path class="art-pad-bumper" d="M58 44c4-14 18-22 38-24l28-2c4 0 6 3 6 7l-1 7c-19 0-43 2-59 12z"/>
+            <path class="art-pad-bumper" d="M262 44c-4-14-18-22-38-24l-28-2c-4 0-6 3-6 7l1 7c19 0 43 2 59 12z"/>
+            <path class="art-pad-body" d="M160 30c36 0 62-8 92 0 40 12 60 66 66 120 4 40-6 64-30 66-20 2-36-14-50-34-12-16-24-24-42-24h-72c-18 0-30 8-42 24-14 20-30 36-50 34-24-2-34-26-30-66 6-54 26-108 66-120 30-8 56 0 92 0z"/>
+            <path fill="url(#pad-volume)" d="M160 30c36 0 62-8 92 0 40 12 60 66 66 120 4 40-6 64-30 66-20 2-36-14-50-34-12-16-24-24-42-24h-72c-18 0-30 8-42 24-14 20-30 36-50 34-24-2-34-26-30-66 6-54 26-108 66-120 30-8 56 0 92 0z"/>
+            <ellipse fill="url(#pad-grip)" cx="34" cy="176" rx="40" ry="46"/>
+            <ellipse fill="url(#pad-grip)" cx="286" cy="176" rx="40" ry="46"/>
+            <path class="art-pad-highlight" d="M72 34c28-7 52 0 88 0s60-7 88 0"/>
+            <g class="art-pad-key-hl" transform="translate(0 -1.2)">
+              <rect x="64" y="85.5" width="36" height="13" rx="3.5"/>
+              <rect x="75.5" y="74" width="13" height="36" rx="3.5"/>
+              <circle cx="238" cy="74" r="8.5"/>
+              <circle cx="238" cy="110" r="8.5"/>
+              <circle cx="220" cy="92" r="8.5"/>
+              <circle cx="256" cy="92" r="8.5"/>
+              <rect x="134" y="68" width="16" height="6" rx="3"/>
+              <rect x="170" y="68" width="16" height="6" rx="3"/>
+              <circle cx="160" cy="100" r="7"/>
+            </g>
+            <g class="art-pad-key">
+              <rect x="64" y="85.5" width="36" height="13" rx="3.5"/>
+              <rect x="75.5" y="74" width="13" height="36" rx="3.5"/>
+              <circle cx="238" cy="74" r="8.5"/>
+              <circle cx="238" cy="110" r="8.5"/>
+              <circle cx="220" cy="92" r="8.5"/>
+              <circle cx="256" cy="92" r="8.5"/>
+              <rect x="134" y="68" width="16" height="6" rx="3"/>
+              <rect x="170" y="68" width="16" height="6" rx="3"/>
+              <circle cx="160" cy="100" r="7"/>
+            </g>
+            <circle class="art-pad-stick" cx="124" cy="128" r="20"/>
+            <circle fill="url(#pad-cap)" cx="124" cy="128" r="13.5"/>
+            <circle class="art-pad-stick" cx="196" cy="128" r="20"/>
+            <circle fill="url(#pad-cap)" cx="196" cy="128" r="13.5"/>
+          </g>
+          <path class="art-leader" d="M217 88 192 43M383 88l41-47M398 116l116-44M354 266l34 149M246 266l-42 149M183 212H59M495 358l50-33"/>
+          <g class="art-leader-end"><circle cx="217" cy="88" r="4"/><circle cx="383" cy="88" r="4"/><circle cx="398" cy="116" r="4"/><circle cx="354" cy="266" r="4"/><circle cx="246" cy="266" r="4"/><circle cx="183" cy="212" r="4"/><circle cx="495" cy="358" r="4"/></g>
+          <g class="art-marker"><circle cx="190" cy="28" r="15"/><text x="190" y="28">1</text></g>
+          <g class="art-marker"><circle cx="430" cy="28" r="15"/><text x="430" y="28">1</text></g>
+          <g class="art-marker"><circle cx="528" cy="66" r="15"/><text x="528" y="66">2</text></g>
+          <g class="art-marker"><circle cx="390" cy="430" r="15"/><text x="390" y="430">2</text></g>
+          <g class="art-marker"><circle cx="202" cy="430" r="15"/><text x="202" y="430">3</text></g>
+          <g class="art-marker"><circle cx="44" cy="212" r="15"/><text x="44" y="212">4</text></g>
+          <g class="art-marker"><circle cx="558" cy="318" r="15"/><text x="558" y="318">5</text></g>
+        </svg>
+        <div class="gamepad-copy">
+          <h2 id="gamepad-title" class="section-title">コントローラで操作</h2>
+          <ol class="gamepad-list">
             <li>右トリガーでシャッターと録画、左トリガーでピントと露出のロック</li>
             <li>右スティックでズーム、ショルダーボタンでレンズの切り替え</li>
             <li>左スティックでピント位置を移動</li>
             <li>十字キーでISO、シャッタースピード、フォーカス、ホワイトバランス、露出補正を調整</li>
             <li>対応するコントローラでは、振動、ライトバー、アダプティブトリガーが各操作を知らせます</li>
-          </ul>
-        </li>
-        <li class="card">
-          <h3>マニュアル操作</h3>
-          <ul>
-            <li>⅓段刻みのISOとシャッタースピード、マニュアルフォーカス、マニュアルホワイトバランスをすべてのレンズで</li>
-            <li>設定ごとに自動か手動を選択。常にカメラの範囲内で調整されます</li>
-          </ul>
-        </li>
-        <li class="card">
-          <h3>フラッシュとセルフタイマー</h3>
-          <ul>
-            <li>カメラにあれば、写真用のフラッシュとビデオ用の連続ライトを「オフ」「自動」「オン」から選択</li>
-            <li>写真と録画開始に使える2秒・5秒・10秒のセルフタイマー。大きなカウントダウン付き</li>
-          </ul>
-        </li>
-        <li class="card">
-          <h3>オーバーレイ</h3>
-          <ul>
-            <li>グリッド、水平、ヒストグラム、ゼブラ、フォーカスピーキング</li>
-          </ul>
-        </li>
-        <li class="card">
-          <h3>フォーマット</h3>
-          <ul>
-            <li>iPhoneが対応していれば、HEIF、JPEG、RAW、Apple ProRAWの写真</li>
-            <li>対応モデルでは、最大4K・最大120fpsのHEVC、H.264、Apple ProResビデオとApple Log</li>
-          </ul>
-        </li>
-        <li class="card">
-          <h3>離れて撮るための設計</h3>
-          <ul>
-            <li>数メートル先からでも読める大きなステータス表示</li>
-            <li>セルフタイマー、フォーカスロック、レンズの切り替え、エラーを知らせる本体のサウンド。カメラの前にいても状況がわかります</li>
-            <li>空き容量と、あと何枚の写真や何分のビデオを撮れるかの目安、iPhoneとコントローラのバッテリー残量</li>
-            <li>ボタンひとつで切り替えられる、フル・最小・非表示のステータス表示</li>
-            <li>VoiceOver、音声コントロール、Dynamic Type、視差効果を減らすに対応</li>
-          </ul>
-        </li>
-        <li class="card">
-          <h3>かんたんに覚えられる</h3>
-          <ul>
-            <li>初回起動時のツアーでコントローラのペアリング方法を確認し、練習用ビューファインダーで操作を試せます</li>
-            <li>実際のカメラで挑む5つの「はじめての撮影」ミッションが、最初の写真から最初のビデオまで案内します</li>
-          </ul>
-        </li>
-        <li class="card">
-          <h3>プライバシーを最優先</h3>
-          <p class="muted">アカウントもトラッキングもなく、データは一切収集しません。写真やビデオは写真ライブラリに直接保存されます。<a href="/ja/privacy/">プライバシーポリシー</a>をお読みください。</p>
-        </li>
-      </ul>
+          </ol>
+        </div>
+      </div>
     </section>
 
-    <section class="compat container" aria-label="互換性">
-      <p>Xbox Wireless Controller、DualSenseおよびDualShock 4ワイヤレスコントローラ、スティックが2本あるその他のMFiコントローラに対応しています。</p>
-      <p class="muted">iOS 17以降を搭載したiPhoneが必要です。</p>
+    <section class="band band-alt" aria-labelledby="features-title">
+      <div class="container">
+        <h2 id="features-title" class="section-title features-head">機能</h2>
+        <ul class="features">
+          <li class="tile">
+            <h3>マニュアル操作</h3>
+            <ul>
+              <li>⅓段刻みのISOとシャッタースピード、マニュアルフォーカス、マニュアルホワイトバランスをすべてのレンズで</li>
+              <li>設定ごとに自動か手動を選択。常にカメラの範囲内で調整されます</li>
+            </ul>
+            <svg class="tile-visual" viewBox="0 0 320 120" width="320" height="120" aria-hidden="true">
+              <path class="vis-rule" d="M10 58h300"/>
+              <path class="vis-tick" d="M22 58v-26M42 58v-12M62 58v-12M82 58v-26M102 58v-12M122 58v-12M142 58v-26M162 58v-12M182 58v-12M202 58v-26M222 58v-12M242 58v-12M262 58v-26M282 58v-12M302 58v-12"/>
+              <text class="vis-text" x="22" y="86">100</text>
+              <text class="vis-text" x="82" y="86">200</text>
+              <text class="vis-text" x="142" y="86">400</text>
+              <text class="vis-text" x="202" y="86">800</text>
+              <text class="vis-text" x="262" y="86">1600</text>
+              <path class="vis-pointer" d="M162 22l-9-14h18z"/>
+              <path class="vis-accent" d="M162 26v34"/>
+            </svg>
+          </li>
+          <li class="tile">
+            <h3>フラッシュとセルフタイマー</h3>
+            <ul>
+              <li>カメラにあれば、写真用のフラッシュとビデオ用の連続ライトを「オフ」「自動」「オン」から選択</li>
+              <li>写真と録画開始に使える2秒・5秒・10秒のセルフタイマー。大きなカウントダウン付き</li>
+            </ul>
+            <svg class="tile-visual" viewBox="0 0 320 120" width="320" height="120" aria-hidden="true">
+              <circle class="vis-soft" cx="86" cy="60" r="44"/>
+              <path class="vis-accent vis-fill-soft" d="M92 30 70 64h16l-4 26 24-36H90z"/>
+              <circle class="vis-line" cx="226" cy="64" r="44"/>
+              <path class="vis-line" d="M216 14h20M226 14v6M262 26l6-6"/>
+              <path class="vis-arc" d="M226 20a44 44 0 1 1-44 44"/>
+              <text class="vis-count" x="226" y="64">10</text>
+            </svg>
+          </li>
+          <li class="tile">
+            <h3>オーバーレイ</h3>
+            <ul>
+              <li>グリッド、水平、ヒストグラム、ゼブラ、フォーカスピーキング</li>
+            </ul>
+            <svg class="tile-visual" viewBox="0 0 320 180" width="320" height="180" aria-hidden="true">
+              <defs><pattern id="zebra" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="zebra-stripe" width="4" height="9"/></pattern></defs>
+              <rect class="overlay-zebra" x="214" y="2" width="104" height="58" rx="0"/>
+              <path class="overlay-grid" d="M107 2v176M213 2v176M2 60h316M2 120h316"/>
+              <path class="overlay-peak" d="M128 150l30-50 16 18 22-38 34 70"/>
+              <path class="overlay-level" d="M118 90h36M166 90h36"/>
+              <path class="overlay-hist" d="M18 164c8 0 12-22 20-26s12 12 18 9c8-5 11-26 19-22s9 32 15 39z"/>
+              <rect class="overlay-frame" x="1" y="1" width="318" height="178" rx="16"/>
+            </svg>
+          </li>
+          <li class="tile tile-wide">
+            <h3>フォーマット</h3>
+            <ul>
+              <li>iPhoneが対応していれば、HEIF、JPEG、RAW、Apple ProRAWの写真</li>
+              <li>対応モデルでは、最大4K・最大120fpsのHEVC、H.264、Apple ProResビデオとApple Log</li>
+            </ul>
+            <p class="tile-formats" aria-hidden="true">
+              <span>HEIF</span>
+              <span>JPEG</span>
+              <span>RAW</span>
+              <span>Apple ProRAW</span>
+              <span>4K</span>
+              <span>120 fps</span>
+              <span>HEVC</span>
+              <span>H.264</span>
+              <span>Apple ProRes</span>
+              <span>Apple Log</span>
+            </p>
+          </li>
+          <li class="tile tile-tall">
+            <h3>離れて撮るための設計</h3>
+            <ul>
+              <li>数メートル先からでも読める大きなステータス表示</li>
+              <li>セルフタイマー、フォーカスロック、レンズの切り替え、エラーを知らせる本体のサウンド。カメラの前にいても状況がわかります</li>
+              <li>空き容量と、あと何枚の写真や何分のビデオを撮れるかの目安、iPhoneとコントローラのバッテリー残量</li>
+              <li>ボタンひとつで切り替えられる、フル・最小・非表示のステータス表示</li>
+              <li>VoiceOver、音声コントロール、Dynamic Type、視差効果を減らすに対応</li>
+            </ul>
+            <svg class="tile-visual" viewBox="0 0 320 150" width="320" height="150" aria-hidden="true">
+              <rect class="vis-line" x="34" y="18" width="34" height="62" rx="7"/>
+              <path class="vis-line" d="M51 80v12M41 92h20M51 92 33 136M51 92l18 44M51 92v44"/>
+              <path class="vis-accent" d="M80 36a14 14 0 0 1 0 26M88 28a26 26 0 0 1 0 42"/>
+              <path class="vis-dim" d="M60 146h200"/>
+              <path class="vis-dim-end" d="M66 140l-6 6 6 6M254 140l6 6-6 6"/>
+              <path class="vis-line vis-pad" d="M226 92c6-3 14-2 22-2s16-1 22 2c9 4 14 18 15 30 1 9-6 12-11 7-5-5-9-11-16-11h-20c-7 0-11 6-16 11-5 5-12 2-11-7 1-12 6-26 15-30z"/>
+              <path class="vis-line" d="M229 104h10M234 99v10"/>
+              <circle class="vis-dot" cx="262" cy="102" r="2.6"/>
+              <circle class="vis-dot" cx="268" cy="108" r="2.6"/>
+            </svg>
+          </li>
+          <li class="tile">
+            <h3>かんたんに覚えられる</h3>
+            <ul>
+              <li>初回起動時のツアーでコントローラのペアリング方法を確認し、練習用ビューファインダーで操作を試せます</li>
+              <li>実際のカメラで挑む5つの「はじめての撮影」ミッションが、最初の写真から最初のビデオまで案内します</li>
+            </ul>
+            <svg class="tile-visual" viewBox="0 0 320 90" width="320" height="90" aria-hidden="true">
+              <path class="vis-track" d="M30 45h260"/>
+              <path class="vis-track-done" d="M30 45h130"/>
+              <circle class="vis-done" cx="30" cy="45" r="15"/>
+              <circle class="vis-done" cx="95" cy="45" r="15"/>
+              <path class="vis-check" d="M23 45l5 5 9-10M88 45l5 5 9-10"/>
+              <circle class="vis-now" cx="160" cy="45" r="15"/>
+              <circle class="vis-dot" cx="160" cy="45" r="5"/>
+              <circle class="vis-next" cx="225" cy="45" r="15"/>
+              <circle class="vis-next" cx="290" cy="45" r="15"/>
+            </svg>
+          </li>
+          <li class="tile">
+            <h3>プライバシーを最優先</h3>
+            <p class="muted">アカウントもトラッキングもなく、データは一切収集しません。写真やビデオは写真ライブラリに直接保存されます。<a href="/ja/privacy/">プライバシーポリシー</a>をお読みください。</p>
+            <svg class="tile-visual" viewBox="0 0 320 150" width="320" height="150" aria-hidden="true">
+              <rect class="vis-line" x="118" y="6" width="84" height="140" rx="16"/>
+              <path class="vis-line" d="M150 16h20"/>
+              <rect class="vis-soft" x="130" y="30" width="18" height="18" rx="4"/>
+              <rect class="vis-soft" x="151" y="30" width="18" height="18" rx="4"/>
+              <rect class="vis-soft" x="172" y="30" width="18" height="18" rx="4"/>
+              <rect class="vis-soft" x="130" y="51" width="18" height="18" rx="4"/>
+              <rect class="vis-soft" x="151" y="51" width="18" height="18" rx="4"/>
+              <rect class="vis-soft" x="172" y="51" width="18" height="18" rx="4"/>
+              <rect class="vis-soft" x="130" y="72" width="18" height="18" rx="4"/>
+              <rect class="vis-soft" x="151" y="72" width="18" height="18" rx="4"/>
+              <circle class="vis-badge" cx="202" cy="112" r="26"/>
+              <rect class="vis-lock" x="191" y="109" width="22" height="16" rx="3.5"/>
+              <path class="vis-lock-loop" d="M195.5 109v-4a6.5 6.5 0 0 1 13 0v4"/>
+            </svg>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band closing" aria-label="互換性">
+      <div class="container">
+        <picture>
+          <source srcset="/assets/icon-dark.jpg" media="(prefers-color-scheme: dark)">
+          <img class="app-icon" src="/assets/icon-light.jpg" alt="" width="96" height="96">
+        </picture>
+        <p class="compat-works">Xbox Wireless Controller、<wbr>DualSenseおよび<wbr>DualShock 4<wbr>ワイヤレスコントローラ、<wbr>スティックが<wbr>2本ある<wbr>その他の<wbr>MFiコントローラに<wbr>対応しています。</p>
+        <p class="muted compat-needs">iOS 17以降を搭載したiPhoneが必要です。</p>
+        <button class="button button-large beta-open" type="button" popovertarget="beta">ベータ版に参加</button>
+        <p class="muted beta-caption">iPhone向けにApp Storeで近日公開</p>
+      </div>
     </section>
   </main>
 
