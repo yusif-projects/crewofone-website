@@ -266,6 +266,10 @@ img {
   font-weight: 650;
 }
 
+.lang-flag {
+  margin-inline-end: 0.5rem;
+}
+
 /* Below this width the header doesn't fit on one line in every language. The menu stays top right, beside the brand, and the other links move to a second line. */
 @media (max-width: 40rem) {
   .site-header .container {
@@ -448,6 +452,39 @@ ol {
     max-height: none;
     margin: 1.5rem auto 0;
   }
+}
+
+.how h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.how-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 0 0 3rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.how-steps > li {
+  counter-increment: step;
+}
+
+/* The list style is off so the cards can sit in a grid, so the number comes from a counter instead. */
+.how-steps > li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  margin-bottom: 0.875rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 650;
 }
 
 .features {
